@@ -1,0 +1,33 @@
+Windows Registry Editor Version 5.00
+
+; ============================================================================
+;  Template: EA registry keys for C&C Generals + Zero Hour (x64 build)
+;  This file is SAFE to publish: it contains NO real serial number.
+;
+;  Local setup:
+;    1. Copy this file to ea-generals-windows.reg
+;    2. Replace both SERIAL_PLACEHOLDER values with your own CD key
+;       (or delete the two [ergc] sections - the serial is only needed
+;        for LAN / online play)
+;  The installer (install-linux.sh) imports serials from
+;  linux-port/vendor/ea-generals-windows.reg - keep that file OUT of git.
+; ============================================================================
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Electronic Arts\EA Games\Generals]
+"InstallPath"="G:\\"
+"Language"="english"
+"Version"=dword:00010007
+"MapPackVersion"=dword:00010000
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Electronic Arts\EA Games\Generals\ergc]
+@="SERIAL_PLACEHOLDER"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Electronic Arts\EA Games\Command and Conquer Generals Zero Hour]
+"InstallPath"="G:\\"
+"Language"="english"
+"UserDataLeafName"="Command and Conquer Generals Zero Hour Data"
+"Version"=dword:00010004
+"MapPackVersion"=dword:00010000
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Electronic Arts\EA Games\Command and Conquer Generals Zero Hour\ergc]
+@="SERIAL_PLACEHOLDER"
